@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.venv/
+# Chains you make while trying the tool
+*.json
+*.json.tmp
